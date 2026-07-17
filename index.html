@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>УГЛИ — ресторан живого огня</title>
+  <meta name="description" content="Ресторан живого огня. Мясо сухой выдержки, сезонное меню, винная карта. Бронируйте стол — вечера здесь разбирают быстро.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#hero" class="nav__logo">УГЛИ<span class="nav__logo-dot"></span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#booking" class="btn btn--gold nav__cta">Забронировать</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <canvas class="hero__embers" id="embers" aria-hidden="true"></canvas>
+    <div class="hero__watermark" aria-hidden="true">угли</div>
+    <div class="hero__content container">
+      <p class="eyebrow reveal">ресторан живого огня · с 2012 года</p>
+      <h1 class="hero__title reveal">Еда, ради которой<br><em>отменяют планы</em></h1>
+      <p class="hero__sub reveal">Открытый огонь, мясо сухой выдержки и десерты, из-за которых
+        гости «на полчасика» остаются до закрытия.</p>
+      <div class="hero__actions reveal">
+        <a href="#booking" class="btn btn--gold">Забронировать стол</a>
+        <a href="#menu" class="link-arrow">Смотреть меню</a>
+      </div>
+      <p class="hero__meta reveal">ул. Огненная, 12<i>·</i>сегодня до 23:00<i>·</i>+7 (495) 000-00-00</p>
+    </div>
+    <a href="#about" class="hero__scroll" aria-label="Листать вниз">
+      <span class="hero__scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>живой огонь</span><i>✦</i><span>мясо сухой выдержки</span><i>✦</i><span>винная карта — 120 позиций</span><i>✦</i><span>десерты, ради которых остаются</span><i>✦</i><span>сезонное меню от шефа</span><i>✦</i>
+      <span>живой огонь</span><i>✦</i><span>мясо сухой выдержки</span><i>✦</i><span>винная карта — 120 позиций</span><i>✦</i><span>десерты, ради которых остаются</span><i>✦</i><span>сезонное меню от шефа</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__images reveal">
+        <img class="about__img about__img--main" src="assets/about-interior.jpg" alt="Зал ресторана" loading="lazy">
+        <img class="about__img about__img--accent" src="assets/about-steak.jpg" alt="Стейк на гриле" loading="lazy">
+      </div>
+      <div class="about__text">
+        <p class="eyebrow reveal">о нас</p>
+        <h2 class="h2 reveal">Мы не «тоже готовим стейки».<br><em>Мы задаём планку.</em></h2>
+        <p class="reveal">Тринадцать лет назад мы поставили в центр кухни живой огонь — и с тех пор
+          не признаём компромиссов. Локальные фермы, собственная камера сухой выдержки,
+          шеф, который лично пробует каждую позицию перед выходом в зал.</p>
+        <p class="reveal">Здесь не бывает «просто ужина». Бывает вечер, о котором потом рассказывают.</p>
+        <div class="counters reveal">
+          <div class="counter"><b data-count="13">0</b><span>лет у огня</span></div>
+          <div class="counter"><b data-count="48">0</b><span>блюд в меню</span></div>
+          <div class="counter"><b data-count="120">0</b><span>позиций вина</span></div>
+          <div class="counter"><b data-count="9">0</b><span>наград и премий</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">меню</p>
+        <h2 class="h2">Хиты, ради которых сюда едут <em>через весь город</em></h2>
+      </div>
+
+      <div class="menu__featured">
+        <article class="dish reveal">
+          <div class="dish__imgwrap"><img src="assets/dish-ribeye.jpg" alt="Стейк рибай" loading="lazy"><span class="dish__tag">хит</span></div>
+          <div class="dish__row"><h3>Рибай на углях</h3><span class="dish__price">2 490 ₽</span></div>
+          <p>Выдержка 30 дней, дымная корочка, соль мальдон. Прожарку доверьте нам.</p>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__imgwrap"><img src="assets/dish-salmon.jpg" alt="Лосось с гриля" loading="lazy"><span class="dish__tag">новинка</span></div>
+          <div class="dish__row"><h3>Лосось на кедровой доске</h3><span class="dish__price">1 690 ₽</span></div>
+          <p>Томится над углями на доске из кедра. Пахнет так, что соседние столы завидуют.</p>
+        </article>
+        <article class="dish reveal">
+          <div class="dish__imgwrap"><img src="assets/dish-dessert.jpg" alt="Шоколадный десерт" loading="lazy"><span class="dish__tag">легенда</span></div>
+          <div class="dish__row"><h3>Карамель и дым</h3><span class="dish__price">690 ₽</span></div>
+          <p>Пломбир, копчёная карамель, вафля и зола из белого шоколада. Да, зола. Поверьте.</p>
+        </article>
+      </div>
+
+      <div class="menu__tabs reveal" role="tablist" aria-label="Разделы меню">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab="starters">Закуски<sup>06</sup></button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="mains">Основные<sup>06</sup></button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="desserts">Десерты<sup>05</sup></button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="drinks">Напитки<sup>05</sup></button>
+      </div>
+
+      <div class="menu__panels reveal">
+        <div class="menu__panel is-active" data-panel="starters" role="tabpanel">
+          <div class="mi"><div class="mi__head"><h4>Тартар из говядины</h4><i></i><span>790 ₽</span></div><p>Вырезка, копчёный желток, гренки на углях</p></div>
+          <div class="mi"><div class="mi__head"><h4>Страчателла и томаты</h4><i></i><span>650 ₽</span></div><p>Узбекские томаты, базиликовое масло, крекер</p></div>
+          <div class="mi"><div class="mi__head"><h4>Печёная свёкла</h4><i></i><span>540 ₽</span></div><p>Из золы, козий сыр, грецкий орех, мёд</p></div>
+          <div class="mi"><div class="mi__head"><h4>Креветки на гриле</h4><i></i><span>890 ₽</span></div><p>Чеснок, чили, лайм — руки испачкаете, не пожалеете</p></div>
+          <div class="mi"><div class="mi__head"><h4>Паштет из печени</h4><i></i><span>520 ₽</span></div><p>Бриошь с огня, вишнёвый конфитюр</p></div>
+          <div class="mi"><div class="mi__head"><h4>Хлеб и дым</h4><i></i><span>290 ₽</span></div><p>Домашняя чиабатта, копчёное масло, соль</p></div>
+        </div>
+        <div class="menu__panel" data-panel="mains" role="tabpanel">
+          <div class="mi"><div class="mi__head"><h4>Рибай на углях</h4><i></i><span>2 490 ₽</span></div><p>Выдержка 30 дней, соль мальдон, дымная корочка</p></div>
+          <div class="mi"><div class="mi__head"><h4>Лосось на кедровой доске</h4><i></i><span>1 690 ₽</span></div><p>Томится над углями, соус из печёного лимона</p></div>
+          <div class="mi"><div class="mi__head"><h4>Утка и вишня</h4><i></i><span>1 450 ₽</span></div><p>Грудка на гриле, вишнёвый демиглас, полба</p></div>
+          <div class="mi"><div class="mi__head"><h4>Ягнёнок восьми часов</h4><i></i><span>1 890 ₽</span></div><p>Лопатка томится ночь, подаётся с печёным чесноком</p></div>
+          <div class="mi"><div class="mi__head"><h4>Паста с грибами из печи</h4><i></i><span>980 ₽</span></div><p>Тальятелле, белые грибы, трюфельное масло</p></div>
+          <div class="mi"><div class="mi__head"><h4>Овощи из огня</h4><i></i><span>720 ₽</span></div><p>Сезонный сет с ромеско — мясоеды тоже заказывают</p></div>
+        </div>
+        <div class="menu__panel" data-panel="desserts" role="tabpanel">
+          <div class="mi"><div class="mi__head"><h4>Карамель и дым</h4><i></i><span>690 ₽</span></div><p>Пломбир, копчёная карамель, зола из белого шоколада</p></div>
+          <div class="mi"><div class="mi__head"><h4>Крем-брюле на огне</h4><i></i><span>520 ₽</span></div><p>Карамелизуем горелкой прямо у стола</p></div>
+          <div class="mi"><div class="mi__head"><h4>Печёная груша</h4><i></i><span>480 ₽</span></div><p>Сидр, мёд, мороженое из козьего молока</p></div>
+          <div class="mi"><div class="mi__head"><h4>Тарт с инжиром</h4><i></i><span>560 ₽</span></div><p>Песочная основа, франжипан, сезонный инжир</p></div>
+          <div class="mi"><div class="mi__head"><h4>Сырная тарелка</h4><i></i><span>890 ₽</span></div><p>Пять фермерских сыров, мёд, орехи, крекеры</p></div>
+        </div>
+        <div class="menu__panel" data-panel="drinks" role="tabpanel">
+          <div class="mi"><div class="mi__head"><h4>Дым и цитрус</h4><i></i><span>590 ₽</span></div><p>Фирменный коктейль: копчёный бурбон, апельсин, битеры</p></div>
+          <div class="mi"><div class="mi__head"><h4>Вино по бокалам</h4><i></i><span>от 450 ₽</span></div><p>12 позиций, сомелье подскажет к вашему блюду</p></div>
+          <div class="mi"><div class="mi__head"><h4>Домашние лимонады</h4><i></i><span>390 ₽</span></div><p>Облепиха, лаванда-черника, классический цитрус</p></div>
+          <div class="mi"><div class="mi__head"><h4>Кофе на песке</h4><i></i><span>320 ₽</span></div><p>Варим по-восточному, с кардамоном</p></div>
+          <div class="mi"><div class="mi__head"><h4>Чайная карта</h4><i></i><span>от 350 ₽</span></div><p>Ферментированные и травяные, завариваем у стола</p></div>
+        </div>
+      </div>
+
+      <p class="menu__note reveal">Это — короткая версия. Полное меню на 48 позиций отдадим в руки за столом.</p>
+    </div>
+  </section>
+
+  <!-- ===== CHEF ===== -->
+  <section class="chef section">
+    <div class="container chef__grid">
+      <div class="chef__imgwrap reveal">
+        <img src="assets/chef-portrait.jpg" alt="Шеф-повар за подачей" loading="lazy">
+      </div>
+      <div class="chef__text reveal">
+        <p class="eyebrow">слово шефа</p>
+        <blockquote class="chef__quote">«Огонь не прощает фальши. Либо продукт честный — либо это заметят все.»</blockquote>
+        <p class="chef__name">Артём Соколов</p>
+        <p class="chef__role">шеф-повар и совладелец · 19 лет у плиты, 13 из них — у огня</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">галерея</p>
+        <h2 class="h2">Атмосфера, которую <em>не передать словами</em></h2>
+      </div>
+      <div class="gallery__grid reveal">
+        <button class="gallery__item gallery__item--tall" data-label="бар" data-full="assets/gal-1.jpg"><img src="assets/gal-1.jpg" alt="Бар вечером" loading="lazy"></button>
+        <button class="gallery__item" data-label="вечерний сет" data-full="assets/gal-2.jpg"><img src="assets/gal-2.jpg" alt="Сервированный зал" loading="lazy"></button>
+        <button class="gallery__item" data-label="от шефа" data-full="assets/gal-3.jpg"><img src="assets/gal-3.jpg" alt="Блюдо от шефа" loading="lazy"></button>
+        <button class="gallery__item gallery__item--tall" data-label="аперитив" data-full="assets/gal-4.jpg"><img src="assets/gal-4.jpg" alt="Аперитивы" loading="lazy"></button>
+        <button class="gallery__item" data-label="основной зал" data-full="assets/gal-5.jpg"><img src="assets/gal-5.jpg" alt="Интерьер ресторана" loading="lazy"></button>
+        <button class="gallery__item" data-label="кухня" data-full="assets/gal-6.jpg"><img src="assets/gal-6.jpg" alt="Работа на кухне" loading="lazy"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="reviews section" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">отзывы</p>
+        <h2 class="h2">Гости говорят <em>лучше нас</em></h2>
+      </div>
+      <div class="slider reveal" id="slider">
+        <div class="slider__track" id="sliderTrack">
+          <figure class="review">
+            <blockquote>«Пришли на час — ушли в полночь. Рибай, который снится. Официант угадал вино с первой попытки. Придём, пока не попробуем всё меню.»</blockquote>
+            <figcaption><b>Марина К.</b><span>Яндекс Карты · 5,0</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>«Я из тех, кто "дома готовлю лучше". Здесь молчал весь ужин. Десерт с золой — это вообще законно? Лучший ресторан за год.»</blockquote>
+            <figcaption><b>Дмитрий А.</b><span>Google · 5,0</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>«Отмечали годовщину. Стол у открытой кухни, огонь, запахи — как театр, только вкусно. Забронировали следующий вечер прямо на месте.»</blockquote>
+            <figcaption><b>Анна и Сергей</b><span>TripAdvisor · 5,0</span></figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>«Водил сюда партнёров из Милана. Итальянцы попросили рецепт хлеба. Хлеба, Карл. Уровень.»</blockquote>
+            <figcaption><b>Игорь В.</b><span>Яндекс Карты · 5,0</span></figcaption>
+          </figure>
+        </div>
+        <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Отзывы"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING ===== -->
+  <section class="booking section" id="booking">
+    <div class="container booking__grid">
+      <div class="booking__info reveal">
+        <p class="eyebrow">бронирование</p>
+        <h2 class="h2">Столы на вечер <em>разбирают к обеду</em></h2>
+        <p>Оставьте заявку — перезвоним в течение 15 минут и подтвердим бронь.
+          Для компаний от 8 человек есть отдельный зал с собственным грилем.</p>
+        <ul class="booking__facts">
+          <li><span>пн–чт</span><b>12:00 — 23:00</b></li>
+          <li><span>пт–сб</span><b>12:00 — 01:00</b></li>
+          <li><span>вс</span><b>12:00 — 22:00</b></li>
+          <li><span>телефон</span><b><a href="tel:+74950000000">+7 (495) 000-00-00</a></b></li>
+        </ul>
+      </div>
+      <form class="booking__form reveal" id="bookingForm" novalidate>
+        <div class="field"><label for="bName">Имя</label><input id="bName" name="name" type="text" placeholder="Как к вам обращаться" required></div>
+        <div class="field"><label for="bPhone">Телефон</label><input id="bPhone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required></div>
+        <div class="field-row">
+          <div class="field"><label for="bDate">Дата</label><input id="bDate" name="date" type="date" required></div>
+          <div class="field"><label for="bTime">Время</label><input id="bTime" name="time" type="time" min="12:00" max="23:00" required></div>
+          <div class="field"><label for="bGuests">Гостей</label>
+            <select id="bGuests" name="guests">
+              <option>1</option><option>2</option><option selected>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8+</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="bWish">Пожелания <em>(необязательно)</em></label><input id="bWish" name="wish" type="text" placeholder="У окна, детский стул, день рождения…"></div>
+        <button type="submit" class="btn btn--gold btn--full">Забронировать стол</button>
+        <p class="booking__policy">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
+        <div class="booking__success" id="bookingSuccess" hidden>
+          <b>Заявка принята!</b>
+          <p>Перезвоним в течение 15 минут и подтвердим бронь. Стол уже почти ваш.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTS ===== -->
+  <section class="contacts section" id="contacts">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">контакты</p>
+        <h2 class="h2">Мы в пяти минутах от вашего <em>«а поехали»</em></h2>
+      </div>
+      <div class="contacts__grid reveal">
+        <div class="contacts__cards">
+          <div class="ccard"><span>адрес</span><b>Москва, ул. Огненная, 12</b><p>вход с набережной, есть парковка</p></div>
+          <div class="ccard"><span>телефон</span><b><a href="tel:+74950000000">+7 (495) 000-00-00</a></b><p>ежедневно с 11:00 до 23:00</p></div>
+          <div class="ccard"><span>почта</span><b><a href="mailto:hello@ugli.rest">hello@ugli.rest</a></b><p>банкеты и сотрудничество</p></div>
+          <div class="ccard"><span>соцсети</span><b><a href="#">Telegram</a> · <a href="#">VK</a> · <a href="#">Instagram*</a></b><p>*принадлежит Meta, признана экстремистской в РФ</p></div>
+        </div>
+        <div class="contacts__map">
+          <iframe title="Карта" src="https://www.openstreetmap.org/export/embed.html?bbox=37.595%2C55.735%2C37.645%2C55.760&layer=mapnik&marker=55.7475%2C37.62" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#hero" class="nav__logo">УГЛИ<span class="nav__logo-dot"></span></a>
+      <nav class="footer__nav">
+        <a href="#about">О нас</a><a href="#menu">Меню</a><a href="#gallery">Галерея</a><a href="#booking">Бронь</a><a href="#contacts">Контакты</a>
+      </nav>
+      <p class="footer__copy">© 2012–2026 Ресторан «УГЛИ». Огонь настоящий, компромиссы — нет.</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="Фото ресторана">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
